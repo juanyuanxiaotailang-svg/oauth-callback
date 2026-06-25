@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<title>OAuth Callback</title>
+</head>
+<body>
+  <h1>認証コードを取得しました</h1>
+  <p>以下の値をコピーして、ターミナルに貼り付けてください。</p>
+  <pre id="code" style="font-size: 1.2em; background: #eee; padding: 1em;"></pre>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    document.getElementById("code").textContent = params.get("code") || "(codeが見つかりませんでした)";
+  </script>
+</body>
+</html>
